@@ -1,0 +1,62 @@
+/* Centering everything on the page */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #abe8ed;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Designing the Card */
+.profile-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 300px;
+  border-top: 8px solid #f6fb61; /* React Blue color */
+}
+
+/* A circle for a profile picture placeholder */
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: #ddd;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+}
+
+h2 { color: #2c3e50; margin-bottom: 5px; }
+p { color: #7f8c8d; margin: 5px 0; }
+
+/* The button styling */
+.update-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #fb8761;
+  border: none;
+  border-radius: 25px;
+  color: #282c34;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.update-btn:hover {
+  background-color: #f1219a;
+  transform: scale(1.05); /* Makes it pop slightly */
+}
+
+/* Styling the new image tag */
+.avatar-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* This makes it a circle */
+  object-fit: cover;   /* This prevents the photo from looking stretched */
+  border: 4px solid #f0f2f5; /* Adds a nice white border around the photo */
+  margin-bottom: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
